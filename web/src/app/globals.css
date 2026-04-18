@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #ffffff;
+  --muted: #94a3b8;
+  --trust: #2563eb;
+  --action: #ef4444;
+  --reward: #facc15;
+  --success: #22c55e;
+  --premium: #9333ea;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@keyframes pulse-slow {
+  0%,
+  100% {
+    box-shadow: 0 0 28px rgba(239, 68, 68, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(239, 68, 68, 0.55);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 2.8s ease-in-out infinite;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}

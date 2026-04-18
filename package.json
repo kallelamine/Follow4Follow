@@ -1,0 +1,11 @@
+{
+  "name": "follow4follow",
+  "private": true,
+  "scripts": {
+    "dev:api": "npm --prefix api run start:dev",
+    "dev:web": "npm --prefix web run dev",
+    "redis:up": "docker compose up redis -d",
+    "start:dev": "npm run dev:api",
+    "promote-admin": "node api/scripts/promote-admin.js"
+  }
+}
